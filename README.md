@@ -3,11 +3,11 @@ My favorite language is Dart, and you'll see me yap about it a lot.
 
 ## Featured Projects
 
+- `discord` package @ [Calebh101/discord[(https://github.com/Calebh101/discord]: A framework around Nyxx that makes Discord bots with slash commands super easy to make.
 - Dexcom docs + package @ [Calebh101/dexcom](https://github.com/Calebh101/dexcom) & [pub.dev/packages/dexcom](https://pub.dev/packages/dexcom): Documentation about the Dexcom Share API, with a Dart package for it.
 - MagnificationScaler @ [Calebh101/MagnificationScaler](https://github.com/Calebh101/MagnificationScaler): Makes the macOS dock magnification scale with its size.
-- SimpleBattery @ [Calebh101/MagnificationScaler](https://github.com/Calebh101/MagnificationScaler): Solves an annoying update to macOS 27's battery icon.
+- SimpleBattery @ [Calebh101/SimpleBattery](https://github.com/Calebh101/SimpleBattery): Solves an annoying update to macOS 27's battery icon.
 - ItlwmCLI @ [Calebh101/ItlwmCLI](https://github.com/Calebh101/ItlwmCLI): An [itlwm](https://github.com/OpenIntelWireless/itlwm) client for the terminal.
-- About This PC @ [Calebh101/About-This-PC](https://github.com/Calebh101/About-This-PC) (in beta): Like About This Mac, but for PCs.
 
 ## Versioning
 
